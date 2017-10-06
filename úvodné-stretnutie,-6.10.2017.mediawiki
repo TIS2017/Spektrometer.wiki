@@ -1,0 +1,33 @@
+dátum: 6.10.2017
+
+prítomní: Kisel Daniel, Hečko Radoslav, Plevka Michal, Singer Michal
+
+agenda:
+
+* dohodnúť sa na pravidelných stretnutiach
+* režim práce a tímové roly
+* stretnutie so zadávateľom
+* zdrojové kódy a vývojové prostredie
+* repozitár
+* úlohy do najbližšieho obdobia
+
+
+priebeh stretnutia:
+
+1. tím sa s cvičiacim dohodol na pravidelných stretnutiach vo štvrtok 13:00 - 13:30 vo FT-Labe. vývojári si nájdu termín pre svoje pravidelné týždňové stretnutia.
+
+2. Tímové roly: Daniel - práca, Radoslav - dokumentácia, MichalP - komunikácia, MichalS - implementácia
+
+3. Usktočnilo sa stretnutie so zadávateľom, existuje zvukový záznam a poznámky, treba spracovať výstup A v časti špecifikácia a uložiť do priečinku dokumentacia/ na github, z toho potom vytvoriť zoznam požiadaviek - neutriedený
+(výstup B) - tiež na github a aj časť C (do 17.10.) - môžete sa inšpirovať tu:
+  https://github.com/TIS2016/Friesbee/tree/Dokumentacia/Dokumenty
+
+4. vývojári dostali k dispozícii kód vo Visual Basicu aj spektrometer, aj aplikáciu bez zdrojákov.
+
+5. Repozitár sme vytvorili a nastavili obmedzenia na komitovanie.
+
+6. Úlohy:<br>
+1. dokumenty pre špecifikáciu A,B,C<br>
+2. zoznámenie sa s HW a SW<br>
+3. pochopiť čo najviac do hĺbky, čo idete tvoriť<br>
+4. nájsť termín pre svoje pravidelné týždňové stretnutia. písať na ňom zápisnicu priamo sem na wiki<br>
