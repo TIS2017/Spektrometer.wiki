@@ -2,4 +2,4 @@ Projekt pre Tvorbu informačných systémov - Softvér na spracovanie a vizualiz
 
 [[Zoznam stretnutí vývojového tímu]]
 
-[[Zoznam stretnutí so zadávateľom]]
+[[Zoznam stretnutí s cvičiacim]]
