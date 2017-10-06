@@ -1,0 +1,5 @@
+Projekt pre Tvorbu informačných systémov - Softvér na spracovanie a vizualizáci údajov zo spektrometra
+
+[[Zoznam stretnutí vývojového tímu]]
+
+[[Zoznam stretnutí so zadávateľom]]
