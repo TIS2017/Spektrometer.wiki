@@ -20,7 +20,7 @@ priebeh stretnutia:
 
 3. Usktočnilo sa stretnutie so zadávateľom, existuje zvukový záznam a poznámky, treba spracovať výstup A v časti špecifikácia a uložiť do priečinku dokumentacia/ na github, z toho potom vytvoriť zoznam požiadaviek - neutriedený
 (výstup B) - tiež na github a aj časť C (do 17.10.) - môžete sa inšpirovať tu:
-  https://github.com/TIS2016/Friesbee/tree/Dokumentacia/Dokumenty
+[https://github.com/TIS2016/Friesbee/tree/Dokumentacia/Dokumenty Dokumenty Frisbee]
 
 4. vývojári dostali k dispozícii kód vo Visual Basicu aj spektrometer, aj aplikáciu bez zdrojákov.
 
