@@ -11,9 +11,9 @@ Výstup A: Daniel Kisel
 Výstup B: Radoslav Hečko
 Výstup C: Na výstupe C sa budú spolu podielať Radoslav Hečko, Michal Plevka a Michal Singer.
 
-- Radoslav Hečko má za úlohu vytvorenie úvodu dokumentu
-- Michal Plevka všeobecný opis aplikácie
-- Michal Singer konkretizáciu požiadaviek
+* Radoslav Hečko má za úlohu vytvorenie úvodu dokumentu
+* Michal Plevka všeobecný opis aplikácie
+* Michal Singer konkretizáciu požiadaviek
 
 
 
