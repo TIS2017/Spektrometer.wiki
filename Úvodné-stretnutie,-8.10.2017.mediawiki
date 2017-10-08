@@ -7,9 +7,9 @@ priebeh stretnutia:
 
 Katalóg požiadaviek má 3 samostanté výstupy, pričom rozdelenie práce tímu je nasledovné:
 
-Výstup A: Daniel Kisel  
-Výstup B: Radoslav Hečko  
-Výstup C: Na výstupe C sa budú spolu podielať Radoslav Hečko, Michal Plevka a Michal Singer.
+Výstup A: Daniel Kisel <br>  
+Výstup B: Radoslav Hečko <br>
+Výstup C: Na výstupe C sa budú spolu podielať Radoslav Hečko, Michal Plevka a Michal Singer. <br>
 
 * Radoslav Hečko má za úlohu vytvorenie úvodu dokumentu
 * Michal Plevka všeobecný opis aplikácie
