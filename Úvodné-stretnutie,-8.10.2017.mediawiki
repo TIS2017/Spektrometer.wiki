@@ -15,8 +15,8 @@ Výstup C: Na výstupe C sa budú spolu podielať Radoslav Hečko, Michal Plevka
 * Michal Plevka všeobecný opis aplikácie
 * Michal Singer konkretizáciu požiadaviek
 
+Michal Singer odskúšal HW a podarilo sa mu rozbehnúť pribalený SW.
 
-
-
+Celý tím má naplánované stretnutie 10.10.2017, kedy si daný SW otestuje a dohodne sa na ďalšom postupe.
 
 
