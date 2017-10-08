@@ -18,4 +18,4 @@ Výstup <b> C </b>: Na výstupe C sa budú spolu podielať Radoslav Hečko, Mich
 Michal Singer odskúšal HW a podarilo sa mu rozbehnúť pribalený SW. <br>
 Celý tím má naplánované stretnutie 10.10.2017, kedy si daný SW otestuje a dohodne sa na ďalšom postupe.
 
-<br><b> 2. </b> Tím sa dohodol na pravidelných stretnutiach v nedeľu o 20:00
+<br><b> 2. </b> Tím sa dohodol na pravidelných stretnutiach v nedeľu o 20:00.
