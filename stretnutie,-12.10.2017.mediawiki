@@ -1,0 +1,19 @@
+dátum: 12.10.2017<br>
+prítomní: všetci
+
+agenda:
+
+# zhodnotenie plnenia úloh
+# stav dokumentácie A,B,C
+# úlohy a termín stretnutia
+
+priebeh stretnutia:
+
+1. je vytvorený zápis zo stretnutia so zadávateľom, nie je ešte poslaný, urýchlene urobiť!
+tím študoval softvér k prístroju, kalibráciu frekvencií spektra kamery,
+začali písať katalóg požiadaviek, majú textový dokument.
+
+2. A existuje, B sa vytvára, C sa vytvára
+
+3. úlohy: zistiť podrobne, čo dokáže VisualBasic aplikácia, skúmať spracovanie obrazu a vytvoriť aplikáciu, ktorá zobrazí obrázok z kamery, pripomínam, že všetko ide cez issues!
+
