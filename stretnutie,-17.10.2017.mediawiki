@@ -2,16 +2,16 @@
 
 <b> Priebeh stretnutia: </b> <br>
 
-Tím sa dohodol na prerozdelení práce do najbližšieho stretnutia.
+    Tím sa dohodol na prerozdelení práce do najbližšieho stretnutia.
 
-<b> Stav dokumentácie: </b> <br>
-* Tím vyrobil katalóg požiadaviek a odovzdal výstupy katalógu požiadaviek: A,B,C.
+<b> Náš progres od posledného stretnutia: </b> <br>
+    -> Tím vyrobil katalóg požiadaviek a odovzdal výstupy katalógu požiadaviek: A,B,C.
+    -> Michal Singer: Vyhľadal spôsob ako zobraziť obrázok z kamery.
 
-<b> úlohy tímu: </b> <br>
+<b> Úlohy tímu do následujúceho stretnutia: </b> <br>
 
-* Radoslav Hečko, Michal Plevka, Daniel Kisel skúmajú, čo dokáže VisualBasic aplikácia, spracovanie obrazu.
-
-* Michal Singer vytvára program, ktorý zobrazí obrázok z kamery. <br>
+    -> Radoslav Hečko, Michal Plevka, Daniel Kisel skúmajú, čo dokáže VisualBasic aplikácia, spracovanie obrazu.
+    -> Michal Singer vytvára program, ktorý zobrazí obrázok z kamery. 
 
 <br> Najbližšie stretnutie má tím naplánované na 22.10.2017.
 
