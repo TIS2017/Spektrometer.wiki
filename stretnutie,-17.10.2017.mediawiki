@@ -1,0 +1,19 @@
+<B> Prítomní: </B>  Hečko Radoslav, Plevka Michal, Kisel Daniel, Singer Michal
+
+<b> Priebeh stretnutia: </b> <br>
+
+Tím sa dohodol na prerozdelení práce do najbližšieho stretnutia.
+
+<b> Stav dokumentácie: </b> <br>
+* Tím vyrobil katalóg požiadaviek a odovzdal výstupy katalógu požiadaviek: A,B,C.
+
+<b> úlohy tímu: </b> <br>
+
+* Radoslav Hečko, Michal Plevka, Daniel Kisel skúmajú, čo dokáže VisualBasic aplikácia, spracovanie obrazu.
+
+* Michal Singer vytvára program, ktorý zobrazí obrázok z kamery. <br>
+
+<br> Najbližšie stretnutie má tím naplánované na 22.10.2017.
+
+
+
