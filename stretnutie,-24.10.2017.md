@@ -18,9 +18,10 @@ Výstup <b> D </b>: Michal Plevka <br>
 * Radoslav Hečko má za úlohu návrh používateľského rozhrania
 * Michal Plevka Zrozumiteľný a jednoznačný návrh implementácie, podľa ktorého sa dá aplikácia vyvinúť
 
-Michal Singer rozbehal AForge Directshow, vďaka ktorému je možné vybrať zo zoznamu kameru 
+Michal Singer rozbehal framework AForge Directshow, vďaka ktorému je možné vybrať zo zoznamu kameru 
 a následne s ňou komunikovať, a získať aj jej properties. <br>
 
+Tím spracoval pripomienky ku katalógu požiadaviek, čaká na schválenie zadávateľom.
 
 
 Celý tím má naplánované stretnutie 29.10.2017.
