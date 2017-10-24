@@ -7,7 +7,7 @@
 
 Návrh má 4 samostanté výstupy, pričom rozdelenie práce tímu je nasledovné:
 
-Výstup <b> A </b>: Daniel Kisel <br>  
+Výstup <b> A </b>: Daniel Kisel <br>
 Výstup <b> B </b>: Michal Singer <br>
 Výstup <b> C </b>: Radoslav Hečko <br>
 Výstup <b> D </b>: Michal Plevka <br>
