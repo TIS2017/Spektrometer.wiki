@@ -19,7 +19,7 @@ Výstup <b> D </b>: Michal Plevka <br>
 * Michal Plevka Zrozumiteľný a jednoznačný návrh implementácie, podľa ktorého sa dá aplikácia vyvinúť
 
 Michal Singer rozbehal AForge Directshow, vďaka ktorému je možné vybrať zo zoznamu kameru 
-a následne s ňou komunikovať. <br>
+a následne s ňou komunikovať, a získať aj jej properties. <br>
 
 
 
