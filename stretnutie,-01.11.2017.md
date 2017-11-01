@@ -2,12 +2,12 @@
 
 <b> Priebeh stretnutia: </b> <br>
 <b> 1. Tím spracoval pripomienky ku katalógu požiadaviek, čaká na schválenie zadávateľom.  </b> <br>
-<b> 2. </b> Tím začal pracovať na návrhu projektu: <br>
+<b> 2.  Tím začal pracovať na návrhu projektu:  </b><br>
 
--Bola rozšírená funkcionalita prototypu softvéru ku spetrometru.
--Michal Singer otestoval natavenie expozičnej doby spektrometra.
--Tím začal vytvárať návrh grafického prostredia aplikácie.  
--Tím začal vytvárať (triedny) UML diagram.
+-Bola rozšírená funkcionalita prototypu softvéru ku spetrometru.<br>
+-Michal Singer otestoval natavenie expozičnej doby spektrometra.<br>
+-Tím začal vytvárať návrh grafického prostredia aplikácie.  <br>
+-Tím začal vytvárať (triedny) UML diagram.<br>
 
 <b> Prerozdelenie implementácie projektu: </b>
 
