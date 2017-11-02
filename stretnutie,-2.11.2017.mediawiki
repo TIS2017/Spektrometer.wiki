@@ -1,0 +1,20 @@
+dátum: 2.11.2017<br>
+prítomní: všetci
+
+agenda:
+
+# zhodnotenie plnenia úloh
+# stav dokumentov
+# plán do ďalšieho obdobia
+
+priebeh stretnutia:
+
+1. Daniel - zapracoval pripomienky ku kat. požiadaviek, pomáhal pri tvorbe triedneho diagramu, Radoslav - pripravil prvú verziu návrhu grafického rozhrania, pomáhal pri tvorbe triedneho diagramu, Michal P - pomáhal pri triednom diagrame a pri úprave kat. požiadaviek, Michal S - pracoval na prototype, čítanie/zápis obrázkov, snímanie jednotlivých snímok, pomáhal tvoriť triedny diagram, pripravoval rozdelenie implementácie: Radoslav - GUI, Daniel - výpočty a kalibrácia, Michal P - grafy, Michal S - kamera, obrázky.
+
+2. A, B časti špecifikácie sú uzavreté, C sa práve uzatvára. Na návrh nie je vytvorený issue, čo ma nepotešilo!
+zvážiť k exportu obrázku pridať aj export textového súboru s popisom nastavení.
+do konfiguračných súborov je dobré ukladať cesty (import, export...) a posledné nastavenia aplikácie.
+na diskusiu so zadávateľom o GUI stačí obrázok, ale do dokumetnu prosím uviesť aj slovný popis jednotlivých prvkov GUI.
+
+3. Formát kalibračných súborov - kontaktovať zadávateľa, formát konfiguračných súborov, formát exportu.
+vytvoriť návrh GUI, poslať cvičiacemu a potom po zapracovaní pripomienok zadávateľovi, dotiahnuť celkový návrh implementácie v podobe triedneho diagramu, k nemu urobiť vysvetľujúci popis ako sú všetky požiadavky v návrhu zachytené.
