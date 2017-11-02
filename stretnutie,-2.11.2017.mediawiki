@@ -18,3 +18,4 @@ na diskusiu so zadávateľom o GUI stačí obrázok, ale do dokumetnu prosím uv
 
 3. Formát kalibračných súborov - kontaktovať zadávateľa, formát konfiguračných súborov, formát exportu.
 vytvoriť návrh GUI, poslať cvičiacemu a potom po zapracovaní pripomienok zadávateľovi, dotiahnuť celkový návrh implementácie v podobe triedneho diagramu, k nemu urobiť vysvetľujúci popis ako sú všetky požiadavky v návrhu zachytené.
+Stretnutie o týždeň pravdepodobne nebude, ak áno, tak najskôr dohodneme mailom.
