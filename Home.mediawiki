@@ -1,4 +1,4 @@
-Projekt pre Tvorbu informačných systémov - Softvér na spracovanie a vizualizáci údajov zo spektrometra
+Projekt pre Tvorbu informačných systémov - Softvér na spracovanie a vizualizáciu údajov zo spektrometra
 
 [[Zoznam stretnutí vývojového tímu]]
 
