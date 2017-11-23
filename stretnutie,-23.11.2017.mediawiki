@@ -1,8 +1,9 @@
-<B> Prítomní: </B> Kisel Daniel, Hečko Radoslav, Plevka Michal, Singer Michal
+<B> Prítomní: </B> Všetci
 
 <b> Priebeh stretnutia: </b> <br><br>
 <b> 1. Tím sa stretol so zadávateľom kvôli objasneniu funkcií grafu (division, subtraction, hľadanie maxím v grafe) </b> <br>
-<b> 2. </b><br>
+<b> 2. testovali sme technológiu LiveCharts, ale došlo ku problému s platenou licenciou LiveCharts.Geared.
+Prebieha vyhľadávanie a testovanie ďalších možných open source / free technológií</b><br>
 <b> 3.  Tím dokončuje dokument návrhu projektu:  </b><br>
 
 Pričom každý člen pracuje na predom dohodnutej Časti dokumentu
