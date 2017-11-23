@@ -3,7 +3,7 @@
 <b> Priebeh stretnutia: </b> <br><br>
 <b> 1. Tím sa stretol so zadávateľom kvôli objasneniu funkcií grafu (division, subtraction, hľadanie maxím v grafe) </b> <br>
 <b> 2. </b><br>
-<b> 3.  Tím má rozpracovaný dokument návrhu projektu:  </b><br>
+<b> 3.  Tím dokončuje dokument návrhu projektu:  </b><br>
 
 Pričom každý člen pracuje na predom dohodnutej Časti dokumentu
 
