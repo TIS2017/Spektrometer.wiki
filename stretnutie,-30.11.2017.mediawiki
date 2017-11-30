@@ -9,10 +9,10 @@
 <b> Prerozdelenie častí implementácie: </b>
 
 * A. Michal Singer: 
-- Komunikácia s driverom
-- Camera Controller
-- Image Holder
-- GUI Camera
+- Komunikácia s driverom <br>
+- Camera Controller <br>
+- Image Holder <br>
+- GUI Camera <br>
 
 * B. podrobný dátový model perzistentných údajov, formátov súborov, komunikačných protokolov má na starosti Michal Plevka.
 * C. návrh používateľského rozhrania má na starosti Radoslav Hečko.
