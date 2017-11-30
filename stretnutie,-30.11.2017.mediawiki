@@ -8,13 +8,20 @@
 
 <b> Prerozdelenie častí implementácie: </b>
 
+<!-- Všetky časti majú následnosť z vrchu nadol. -->
+
 * A. Michal Singer - Komunikácia s driverom: <br>
 - Camera Controller <br>
 - Image Holder <br>
 - GUI Camera <br><br>
 
-* B. Daniel Kisel: 
-- Spracovanie dát z obrázka <br>
--  <br>
-- Image Holder <br>
-- GUI Camera <br><br>
+* B. Daniel Kisel - Spracovanie dát z obrázka: <br>
+- Image Calculator <br>
+- Pixel Convertor <br>
+- Calibration <br><br>
+
+* C. Michal Plevka - Práca s grafom: <br>
+- Graph Controller <br>
+- Graph Viewer <br>
+- Export <br><br>
+- Import <br><br>
