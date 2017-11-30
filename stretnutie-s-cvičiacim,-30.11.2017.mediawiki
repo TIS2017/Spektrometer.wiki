@@ -1,0 +1,17 @@
+dátum: 30.11.2017<br>
+prítomní: všetci
+
+agenda:
+
+# zhodnotenie plnenia úloh
+# stav dokumentov
+# plán do ďalšieho obdobia
+
+priebeh stretnutia:
+
+1. Daniel - upravoval návrh, vytvoril testovacie scenáre, už len dokončiť, Radoslav - upravoval návrh (gui), začal implementáciu, Michal P - upravoval návrh, testoval technológie, pomáhal pri členení implementácie, Michal S - dokončoval návrh, rozdelenie na základné komponenty, všetci začali rozdelenie implementácie.
+
+2. návrh je takmer hotový, prosím dokončiť. 
+
+3. treba zistiť, či sa zobrazuje priemer, alebo len aktuálny obraz z kamery. zapísať rozdelenie implementácie.
+používať github na zdieľanie kódu - vytvoriť 15+ issues týkajúcich sa implementácie, dokončiť testovacie scenáre a poslať mailom upozornenie, vyjadrím sa. domyslieť čo so šírkou monitora - ak mám monitor 1280 alebo 1024 - ako to má vyzerať? a ako má vyzerať na 1920?
