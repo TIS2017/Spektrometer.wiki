@@ -8,7 +8,7 @@
 
 <b> Prerozdelenie častí implementácie: </b>
 
-<!-- Všetky časti majú následnosť z vrchu nadol. -->
+<!-- Všetky podčasti majú vzhľadom na celú časť, na ktorej pracuje člen tímu následnosť z vrchu nadol. -->
 
 * A. Michal Singer - Komunikácia s driverom: <br>
 - Camera Controller <br>
@@ -19,6 +19,12 @@
 - Image Calculator <br>
 - Pixel Convertor <br>
 - Calibration <br><br>
+
+* C. Michal Plevka - Práca s grafom: <br>
+- Graph Controller <br>
+- Graph Viewer <br>
+- Export <br><br>
+- Import <br><br>
 
 * C. Michal Plevka - Práca s grafom: <br>
 - Graph Controller <br>
