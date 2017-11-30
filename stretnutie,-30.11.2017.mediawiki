@@ -26,8 +26,6 @@
 - Export <br><br>
 - Import <br><br>
 
-* C. Michal Plevka - Práca s grafom: <br>
-- Graph Controller <br>
-- Graph Viewer <br>
-- Export <br><br>
-- Import <br><br>
+* D. Radoslav Hečko - Graphic Interface: <br>
+- Main Menu -> Menu Component <br>
+- Tool bar: Camera view, Measurement view, Calibration, Import, Export <br>
