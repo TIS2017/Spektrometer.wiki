@@ -1,14 +1,11 @@
 <B> Prítomní: </B> Všetci
 
 <b> Priebeh stretnutia: </b> <br><br>
-<b> 1. Tím sa stretol so zadávateľom kvôli objasneniu funkcií grafu (division, subtraction, hľadanie maxím v grafe) </b> <br>
-<b> 2. testovali sme technológiu LiveCharts, ale došlo ku problému s platenou licenciou LiveCharts.Geared.
-Prebieha vyhľadávanie a testovanie ďalších možných open source / free technológií</b><br>
-<b> 3.  Tím dokončuje dokument návrhu projektu:  </b><br>
+<b> 1. Rozdelenie implementácie aplikácie medzi členov tímu </b><br>
+<b> 2. </b>Vytvorenie dokumentu s testovacími scenármi<br>
 
-Pričom každý člen pracuje na predom dohodnutej Časti dokumentu
 
-<b> Prerozdelenie častí návrhu dokumentu projektu: </b>
+<b> Prerozdelenie častí implementácie: </b>
 
 * A. podrobnú špecifikáciu vonkajších interfejsov má na starosti Daniel Kisel.
 * B. podrobný dátový model perzistentných údajov, formátov súborov, komunikačných protokolov má na starosti Michal Plevka.
