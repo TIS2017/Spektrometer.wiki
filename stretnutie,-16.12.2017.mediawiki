@@ -1,0 +1,8 @@
+<B> Prítomní: </B> Všetci
+
+<b> Priebeh stretnutia: </b> <br><br>
+<b> 1. Tím začal implementovať triedy, z triedneho diagramu Spektrometra.  </b><br><br>
+<b> Michal Singer: </b>Vytvoril celkovú štrúktúru tried Spektrometra, ktoré naplnil dátami, implementuje triedy: Camera Controller, Image Controller.<br>
+<b> Radoslav Hečko: </b>Implementácia tried z GUI, design. <br>
+<b> Daniel Kisel: </b>Implementácia tried: Importu,Exportu,Image Calculator, Graph Calculator.<br>
+<b> Michal Plevka: </b>Implementácia tried: GraphView, GraphController.<br>
