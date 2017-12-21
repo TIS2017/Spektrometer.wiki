@@ -1,0 +1,16 @@
+dátum: 21.12.2017<br>
+prítomní: všetci
+
+agenda:
+
+# zhodnotenie plnenia úloh
+# stav dokumentov
+# plán do ďalšieho obdobia
+
+priebeh stretnutia:
+
+1. Radoslav - implementácia GUI, Daniel - implementácia výpočtov, Michal S - ziskavanie obrazkov z kamery, Michal P - zobrazovanie grafov. 
+
+2. implementácia sa rozbehla
+
+3. čo najskor dokončiť implementáciu.
